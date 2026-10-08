@@ -1,6 +1,7 @@
-- 👋 Hi, I’m @atphelan
-- 🌱 My background is in theoretical physics (MSci) and I have worked as a Data Scientist for the agrifood industry
-- I now do collaborative population-level biophysical modelling of blood cells to help explain and improve lab data!
+👋 Hi, I’m @atphelan
+🌱 My background is in theoretical physics (MSci) and I have worked as a Data Scientist for the agrifood industry.
+🔬 Currently a PhD student researching how microscopic behaviours in blood cells lead to different long-term outcomes!
+    My work has been used to characterise the organisation of niches in bone marrow, predict the risk of clonal haematopoiesis, and optimise measurements of the cell cycle.
 
 
 <!---
